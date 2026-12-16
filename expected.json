@@ -1,0 +1,22 @@
+[
+  [
+    {
+      "id": "Folk",
+      "stage": "Lawn"
+    },
+    {
+      "id": "Jazz",
+      "stage": "Lawn"
+    },
+    {
+      "id": "Solo",
+      "stage": "Loft"
+    }
+  ],
+  [
+    {
+      "a.id": "Jazz",
+      "b.id": "Solo"
+    }
+  ]
+]

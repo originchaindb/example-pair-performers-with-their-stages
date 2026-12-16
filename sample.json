@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Jazz",
+    "stage": "Lawn",
+    "minute": 15
+  },
+  {
+    "id": "Folk",
+    "stage": "Lawn",
+    "minute": 45
+  },
+  {
+    "id": "Solo",
+    "stage": "Loft",
+    "minute": 15
+  }
+]
