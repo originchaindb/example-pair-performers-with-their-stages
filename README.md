@@ -1,6 +1,6 @@
 # Pair performers with their stages
 
-**Festival production** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3203) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#pair-performers-with-their-stages)
+**Festival production** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3203)
 
 **Which performances clash?** A festival visitor wants to see every opening song. Two stages can play at once, but one person can't be at both.
 
